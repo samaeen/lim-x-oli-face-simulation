@@ -1,0 +1,4 @@
+source;share/limxsdk_lowlevel/local_setup.bash
+source;share/limxsdk_lowlevel/local_setup.dsv
+source;share/limxsdk_lowlevel/local_setup.sh
+source;share/limxsdk_lowlevel/local_setup.zsh

@@ -1,0 +1,101 @@
+[0.032s] Invoking command in '/home/samaeen/faceSimulator/build/HU_D04_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/samaeen/faceSimulator/humanoid-mujoco-sim/humanoid-description/HU_D04_description -DCMAKE_INSTALL_PREFIX=/home/samaeen/faceSimulator/install/HU_D04_description
+[0.821s] -- The C compiler identification is GNU 11.4.0
+[1.616s] -- The CXX compiler identification is GNU 11.4.0
+[2.094s] -- Detecting C compiler ABI info
+[2.318s] -- Detecting C compiler ABI info - done
+[2.323s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.324s] -- Detecting C compile features
+[2.324s] -- Detecting C compile features - done
+[2.327s] -- Detecting CXX compiler ABI info
+[2.554s] -- Detecting CXX compiler ABI info - done
+[2.560s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.560s] -- Detecting CXX compile features
+[2.561s] -- Detecting CXX compile features - done
+[2.561s] [0mCurrently in ROS2 compilation environment[0m
+[2.563s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.718s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.905s] WARNING: Package name "HU_D04_description" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[2.932s] -- Configuring done
+[2.939s] -- Generating done
+[2.943s] -- Build files have been written to: /home/samaeen/faceSimulator/build/HU_D04_description
+[2.949s] Invoked command in '/home/samaeen/faceSimulator/build/HU_D04_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/samaeen/faceSimulator/humanoid-mujoco-sim/humanoid-description/HU_D04_description -DCMAKE_INSTALL_PREFIX=/home/samaeen/faceSimulator/install/HU_D04_description
+[2.951s] Invoking command in '/home/samaeen/faceSimulator/build/HU_D04_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/samaeen/faceSimulator/build/HU_D04_description -- -j12 -l12
+[3.006s] Invoked command in '/home/samaeen/faceSimulator/build/HU_D04_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/samaeen/faceSimulator/build/HU_D04_description -- -j12 -l12
+[3.008s] Invoking command in '/home/samaeen/faceSimulator/build/HU_D04_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/samaeen/faceSimulator/build/HU_D04_description
+[3.018s] -- Install configuration: ""
+[3.018s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes
+[3.020s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01
+[3.021s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_shoulder_roll_link.STL
+[3.024s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_A_achilles_link.STL
+[3.025s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_shoulder_roll_link.STL
+[3.029s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/neck_yaw_link.STL
+[3.032s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_elbow_link.STL
+[3.034s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_B_achilles_link.STL
+[3.035s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_A_achilles_cp_link.STL
+[3.036s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_pitch_link.STL
+[3.050s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/base_link.STL
+[3.057s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_wrist_roll_link.STL
+[3.059s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_B_achilles_cp_link.STL
+[3.060s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_wrist_pitch_link.STL
+[3.062s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_B_achilles_cp_link.STL
+[3.063s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_hip_roll_link.STL
+[3.066s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_A_achilles_rod_link.STL
+[3.066s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_ankle_pitch_link.STL
+[3.068s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_knee_link.STL
+[3.076s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_A_link.STL
+[3.078s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_B_rod_link.STL
+[3.078s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_elbow_link.STL
+[3.080s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/neck_pitch_link.STL
+[3.083s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_knee_link.STL
+[3.089s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_yaw_link.STL
+[3.093s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_hip_pitch_link.STL
+[3.095s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_A_rod_link.STL
+[3.096s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_B_achilles_rod_link.STL
+[3.097s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_ankle_roll_link.STL
+[3.103s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_A_cp_link.STL
+[3.105s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_B_achilles_link.STL
+[3.106s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_wrist_roll_link.STL
+[3.108s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_wrist_yaw_link.STL
+[3.110s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_hip_roll_link.STL
+[3.112s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_shoulder_yaw_link.STL
+[3.114s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_hip_yaw_link.STL
+[3.117s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_B_link.STL
+[3.119s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_roll_link.STL
+[3.121s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_shoulder_yaw_link.STL
+[3.123s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_B_achilles_rod_link.STL
+[3.124s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/d435_link.STL
+[3.126s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_shoulder_pitch_link.STL
+[3.129s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_A_achilles_link.STL
+[3.131s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_A_achilles_rod_link.STL
+[3.131s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_A_achilles_cp_link.STL
+[3.132s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_ankle_pitch_link.STL
+[3.133s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_wrist_pitch_link.STL
+[3.135s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_hip_yaw_link.STL
+[3.138s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/left_ankle_roll_link.STL
+[3.142s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/waist_B_cp_link.STL
+[3.144s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_shoulder_pitch_link.STL
+[3.146s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_hip_pitch_link.STL
+[3.148s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/meshes/HU_D04_01/right_wrist_yaw_link.STL
+[3.149s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/urdf
+[3.150s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/urdf/HU_D04_01.urdf
+[3.151s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/urdf/HU_D04_01.srdf
+[3.152s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/xml
+[3.153s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/xml/HU_D04_01.xml
+[3.154s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/world
+[3.155s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/world/empty_world.world
+[3.157s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/ament_index/resource_index/package_run_dependencies/HU_D04_description
+[3.158s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/ament_index/resource_index/parent_prefix_path/HU_D04_description
+[3.158s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/environment/ament_prefix_path.sh
+[3.159s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/environment/ament_prefix_path.dsv
+[3.159s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/environment/path.sh
+[3.159s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/environment/path.dsv
+[3.159s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/local_setup.bash
+[3.160s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/local_setup.sh
+[3.160s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/local_setup.zsh
+[3.160s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/local_setup.dsv
+[3.160s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/package.dsv
+[3.161s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/ament_index/resource_index/packages/HU_D04_description
+[3.162s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/cmake/HU_D04_descriptionConfig.cmake
+[3.162s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/cmake/HU_D04_descriptionConfig-version.cmake
+[3.162s] -- Installing: /home/samaeen/faceSimulator/install/HU_D04_description/share/HU_D04_description/package.xml
+[3.166s] Invoked command in '/home/samaeen/faceSimulator/build/HU_D04_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/samaeen/faceSimulator/build/HU_D04_description

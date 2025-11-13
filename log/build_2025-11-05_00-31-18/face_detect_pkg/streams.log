@@ -1,0 +1,24 @@
+[0.677s] Invoking command in '/home/samaeen/faceSimulator/src/face_detect_pkg': PYTHONPATH=/home/samaeen/faceSimulator/build/face_detect_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_detect_pkg build --build-base /home/samaeen/faceSimulator/build/face_detect_pkg/build install --record /home/samaeen/faceSimulator/build/face_detect_pkg/install.log --single-version-externally-managed install_data
+[0.881s] running egg_info
+[0.881s] writing ../../build/face_detect_pkg/face_detect_pkg.egg-info/PKG-INFO
+[0.881s] writing dependency_links to ../../build/face_detect_pkg/face_detect_pkg.egg-info/dependency_links.txt
+[0.882s] writing entry points to ../../build/face_detect_pkg/face_detect_pkg.egg-info/entry_points.txt
+[0.882s] writing requirements to ../../build/face_detect_pkg/face_detect_pkg.egg-info/requires.txt
+[0.882s] writing top-level names to ../../build/face_detect_pkg/face_detect_pkg.egg-info/top_level.txt
+[0.884s] reading manifest file '../../build/face_detect_pkg/face_detect_pkg.egg-info/SOURCES.txt'
+[0.886s] writing manifest file '../../build/face_detect_pkg/face_detect_pkg.egg-info/SOURCES.txt'
+[0.886s] running build
+[0.886s] running build_py
+[0.886s] copying face_detect_pkg/face_detector.py -> /home/samaeen/faceSimulator/build/face_detect_pkg/build/lib/face_detect_pkg
+[0.887s] running install
+[0.887s] running install_lib
+[0.888s] copying /home/samaeen/faceSimulator/build/face_detect_pkg/build/lib/face_detect_pkg/face_detector.py -> /home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages/face_detect_pkg
+[0.889s] byte-compiling /home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages/face_detect_pkg/face_detector.py to face_detector.cpython-310.pyc
+[0.892s] running install_data
+[0.892s] running install_egg_info
+[0.894s] removing '/home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages/face_detect_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.894s] Copying ../../build/face_detect_pkg/face_detect_pkg.egg-info to /home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages/face_detect_pkg-0.0.0-py3.10.egg-info
+[0.896s] running install_scripts
+[0.916s] Installing face_detector script to /home/samaeen/faceSimulator/install/face_detect_pkg/lib/face_detect_pkg
+[0.916s] writing list of installed files to '/home/samaeen/faceSimulator/build/face_detect_pkg/install.log'
+[0.943s] Invoked command in '/home/samaeen/faceSimulator/src/face_detect_pkg' returned '0': PYTHONPATH=/home/samaeen/faceSimulator/build/face_detect_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samaeen/faceSimulator/install/face_detect_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_detect_pkg build --build-base /home/samaeen/faceSimulator/build/face_detect_pkg/build install --record /home/samaeen/faceSimulator/build/face_detect_pkg/install.log --single-version-externally-managed install_data

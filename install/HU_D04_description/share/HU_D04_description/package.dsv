@@ -1,0 +1,8 @@
+source;share/HU_D04_description/hook/cmake_prefix_path.ps1
+source;share/HU_D04_description/hook/cmake_prefix_path.dsv
+source;share/HU_D04_description/hook/cmake_prefix_path.sh
+source;share/HU_D04_description/local_setup.bash
+source;share/HU_D04_description/local_setup.dsv
+source;share/HU_D04_description/local_setup.ps1
+source;share/HU_D04_description/local_setup.sh
+source;share/HU_D04_description/local_setup.zsh

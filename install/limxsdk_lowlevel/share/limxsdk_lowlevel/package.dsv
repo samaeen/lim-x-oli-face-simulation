@@ -1,0 +1,11 @@
+source;share/limxsdk_lowlevel/hook/cmake_prefix_path.ps1
+source;share/limxsdk_lowlevel/hook/cmake_prefix_path.dsv
+source;share/limxsdk_lowlevel/hook/cmake_prefix_path.sh
+source;share/limxsdk_lowlevel/hook/ld_library_path_lib.ps1
+source;share/limxsdk_lowlevel/hook/ld_library_path_lib.dsv
+source;share/limxsdk_lowlevel/hook/ld_library_path_lib.sh
+source;share/limxsdk_lowlevel/local_setup.bash
+source;share/limxsdk_lowlevel/local_setup.dsv
+source;share/limxsdk_lowlevel/local_setup.ps1
+source;share/limxsdk_lowlevel/local_setup.sh
+source;share/limxsdk_lowlevel/local_setup.zsh

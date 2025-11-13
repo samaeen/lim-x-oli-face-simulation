@@ -1,0 +1,49 @@
+[0.249s] Invoking command in '/home/samaeen/faceSimulator/build/limxsdk_lowlevel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/samaeen/faceSimulator/install/face_detect_pkg:/opt/ros/humble /usr/bin/cmake --build /home/samaeen/faceSimulator/build/limxsdk_lowlevel -- -j12 -l12
+[0.296s] [35m[1mConsolidate compiler generated dependencies of target pf_joint_move[0m
+[0.297s] [35m[1mConsolidate compiler generated dependencies of target pf_groupJoints_move[0m
+[0.314s] [100%] Built target pf_groupJoints_move
+[0.315s] [100%] Built target pf_joint_move
+[0.327s] Invoked command in '/home/samaeen/faceSimulator/build/limxsdk_lowlevel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/samaeen/faceSimulator/install/face_detect_pkg:/opt/ros/humble /usr/bin/cmake --build /home/samaeen/faceSimulator/build/limxsdk_lowlevel -- -j12 -l12
+[0.330s] Invoking command in '/home/samaeen/faceSimulator/build/limxsdk_lowlevel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/samaeen/faceSimulator/install/face_detect_pkg:/opt/ros/humble /usr/bin/cmake --install /home/samaeen/faceSimulator/build/limxsdk_lowlevel
+[0.338s] -- Install configuration: "Release"
+[0.338s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include/
+[0.338s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk
+[0.338s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/datatypes.h
+[0.338s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability
+[0.339s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/plugin_registry.h
+[0.339s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/base_ability.h
+[0.339s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/rate.h
+[0.339s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/yaml_config_parser.h
+[0.339s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/ability_manager.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/robot_data.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/ability/plugin_loader.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/humanoid.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/wheellegged.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/tron2.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/apibase.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/pointfoot.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/include//limxsdk/macros.h
+[0.340s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/lib/.
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/lib/./liblimxsdk_lowlevel.so
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/library_path.sh
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/library_path.dsv
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/ament_index/resource_index/package_run_dependencies/limxsdk_lowlevel
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/ament_index/resource_index/parent_prefix_path/limxsdk_lowlevel
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/ament_prefix_path.sh
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/ament_prefix_path.dsv
+[0.341s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/path.sh
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/environment/path.dsv
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/local_setup.bash
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/local_setup.sh
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/local_setup.zsh
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/local_setup.dsv
+[0.342s] -- Installing: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/package.dsv
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/ament_index/resource_index/packages/limxsdk_lowlevel
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/cmake/ament_cmake_export_libraries-extras.cmake
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/cmake/limxsdk_lowlevelConfig.cmake
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/cmake/limxsdk_lowlevelConfig-version.cmake
+[0.342s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/share/limxsdk_lowlevel/package.xml
+[0.343s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/lib/limxsdk_lowlevel/pf_joint_move
+[0.344s] -- Up-to-date: /home/samaeen/faceSimulator/install/limxsdk_lowlevel/lib/limxsdk_lowlevel/pf_groupJoints_move
+[0.347s] Invoked command in '/home/samaeen/faceSimulator/build/limxsdk_lowlevel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/samaeen/faceSimulator/install/face_detect_pkg:/opt/ros/humble /usr/bin/cmake --install /home/samaeen/faceSimulator/build/limxsdk_lowlevel
